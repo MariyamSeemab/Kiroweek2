@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edu Buddy - Smart Study File Organizer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Edu Buddy</h1>
+            <p class="tagline">Your Smart Study File Organizer</p>
+        </div>
+        
+        <div class="upload-section">
+            <h2>Upload Your Study File</h2>
+            <p class="instructions">
+                Upload a PDF or text file, and Edu Buddy will automatically detect the subject 
+                and organize it for you!
+            </p>
+            
+            <form action="/upload" method="post" enctype="multipart/form-data" class="upload-form">
+                <div class="file-input-wrapper">
+                    <input type="file" name="file" id="file" accept=".pdf,.txt" required>
+                    <label for="file" class="file-label">
+                        <span class="file-icon">📄</span>
+                        <span class="file-text">Choose a file...</span>
+                    </label>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <span>Organize My File</span>
+                    <span class="btn-icon">✨</span>
+                </button>
+            </form>
+            
+            <div class="supported-formats">
+                <p><strong>Supported formats:</strong> PDF, TXT</p>
+                <p><strong>Subjects:</strong> Math, Science, History, IoT, English</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Update file label when file is selected
+        const fileInput = document.getElementById('file');
+        const fileText = document.querySelector('.file-text');
+        
+        fileInput.addEventListener('change', function(e) {
+            if (e.target.files.length > 0) {
+                fileText.textContent = e.target.files[0].name;
+            } else {
+                fileText.textContent = 'Choose a file...';
+            }
+        });
+    </script>
+</body>
+</html>

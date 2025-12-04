@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success - Edu Buddy</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Edu Buddy</h1>
+            <p class="tagline">Your Smart Study File Organizer</p>
+        </div>
+        
+        <div class="result-section">
+            <div class="success-icon">✅</div>
+            <h2>File Organized Successfully!</h2>
+            
+            <div class="result-details">
+                <div class="result-item">
+                    <span class="label">📖 Subject Detected:</span>
+                    <span class="value subject-badge">{{ subject }}</span>
+                </div>
+                
+                <div class="result-item">
+                    <span class="label">📄 Original Filename:</span>
+                    <span class="value">{{ original_filename }}</span>
+                </div>
+                
+                <div class="result-item">
+                    <span class="label">📁 New Location:</span>
+                    <span class="value file-path">{{ file_path }}</span>
+                </div>
+            </div>
+            
+            <a href="/" class="back-btn">
+                <span class="btn-icon">⬅️</span>
+                <span>Upload Another File</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
