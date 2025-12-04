@@ -158,21 +158,6 @@ python --version
 pip --version
 ```
 
-## 📸 Screenshots
-
-### Upload Interface
-![Upload Interface Placeholder]
-*Clean, simple interface for uploading study files*
-
-### Results Page
-![Results Page Placeholder]
-*Shows detected subject and file location*
-
-## 🔗 Links
-
-- **GitHub Repository**: [Add your GitHub link here]
-- **AWS Builder Center Blog**: [Add your blog link here]
-
 ## 🎓 Future Enhancements
 
 - Support for DOCX, PPTX files
@@ -195,3 +180,4 @@ Built with Flask, scikit-learn, and PyPDF2. Designed for lazy students who want 
 ---
 
 **Made with ❤️ by a lazy student who hates organizing files manually**
+
